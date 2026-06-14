@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter </title>
+</head>
+
+<body>
+    <h1>Counter : <span id="updateCounter">0</span></h1>
+    <button id="incre" onclick="increCounter()">Increment</button>
+    <button id="decre" onclick="decreCounter()">Decrement</button>
+    <button id="reset" onclick="resetCounter()">Reset</button>
+
+    <script>
+        let count = 0;
+        let updateCounter = document.getElementById("updateCounter");
+        function increCounter() {
+            count = count + 1;
+            updateCounter.innerHTML = count;
+
+        }
+         function decreCounter() {
+            count = count < 1 ? 0 : count-1;
+            updateCounter.innerHTML = count;
+
+        }
+         function resetCounter() {
+            count = 0;
+            updateCounter.innerHTML = count;
+
+        }
+
+    </script>
+</body>
+
+</html>
